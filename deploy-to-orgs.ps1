@@ -15,10 +15,22 @@ Write-Host ""
 # =============================================================================
 
 $organizations = @(
-    "AuruaLily",           # Your primary org
-    # "YourOrg2",          # Add more orgs here
-    # "YourOrg3",
-    # "YourOrg4"
+    "AuruaHQ",
+    "AuruaLily",
+    "AuruaCloud",
+    "AuruaCore",
+    "AuruaStudio",
+    "AuruaGameEngine",
+    "AuruaMedia",
+    "AuruaSuites",
+    "AuruaSocial",
+    "AuruaLangs",
+    "AuruaOS",
+    "AuruaConsoles",
+    "AuruaBrowser",
+    "AuruaDevices",
+    "AuruaGames",
+    "AuruaMobile"
 )
 
 $repoName = "aurua-lily-ui"
